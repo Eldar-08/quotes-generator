@@ -1,0 +1,259 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background: linear-gradient(135deg, #f5f7fa 0%, #c3cfe2 100%);
+    min-height: 100vh;
+    padding: 20px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.container {
+    max-width: 900px;
+    width: 100%;
+}
+
+.header {
+    text-align: center;
+    margin-bottom: 40px;
+}
+
+.header h1 {
+    font-size: 42px;
+    color: #5a67d8;
+    margin-bottom: 10px;
+    font-weight: 700;
+}
+
+.header p {
+    font-size: 16px;
+    color: #4a5568;
+    line-height: 1.6;
+}
+
+.categories-section {
+    margin-bottom: 30px;
+}
+
+.categories-section h2 {
+    font-size: 18px;
+    color: #2d3748;
+    margin-bottom: 10px;
+    text-align: center;
+}
+
+.api-info {
+    font-size: 14px;
+    color: #718096;
+    text-align: center;
+    margin-bottom: 15px;
+}
+
+.category-buttons {
+    display: flex;
+    gap: 10px;
+    flex-wrap: wrap;
+    justify-content: center;
+    margin-bottom: 20px;
+}
+
+.category-btn {
+    padding: 10px 20px;
+    border: 2px solid #e2e8f0;
+    border-radius: 25px;
+    background: #f7fafc;
+    color: #4a5568;
+    font-size: 14px;
+    font-weight: 500;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    white-space: nowrap;
+}
+
+.category-btn .icon {
+    font-size: 16px;
+}
+
+.category-btn:hover {
+    border-color: #cbd5e0;
+    background: #edf2f7;
+    transform: translateY(-2px);
+}
+
+.category-btn.active {
+    border-color: #5a67d8;
+    background: #eef2ff;
+    color: #5a67d8;
+    box-shadow: 0 4px 12px rgba(90, 103, 216, 0.15);
+}
+
+.submit-btn {
+    display: block;
+    margin: 0 auto 30px;
+    padding: 12px 24px;
+    border: 2px dashed #cbd5e0;
+    border-radius: 8px;
+    background: transparent;
+    color: #4a5568;
+    font-size: 14px;
+    font-weight: 500;
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+
+.submit-btn:hover {
+    border-color: #a0aec0;
+    background: #f7fafc;
+    color: #2d3748;
+}
+
+.quote-card {
+    background: linear-gradient(135deg, #fef5e7 0%, #fde8d0 100%);
+    border: 3px solid #f9d570;
+    border-radius: 16px;
+    padding: 50px 30px;
+    text-align: center;
+    margin-bottom: 20px;
+    box-shadow: 0 8px 24px rgba(0, 0, 0, 0.1);
+    animation: slideIn 0.4s ease-out;
+}
+
+@keyframes slideIn {
+    from {
+        opacity: 0;
+        transform: translateY(10px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+.quote-icon {
+    font-size: 48px;
+    margin-bottom: 20px;
+    animation: bounce 2s infinite;
+}
+
+@keyframes bounce {
+
+    0%,
+    100% {
+        transform: translateY(0);
+    }
+
+    50% {
+        transform: translateY(-10px);
+    }
+}
+
+.quote-text {
+    font-size: 18px;
+    color: #6b5d52;
+    line-height: 1.8;
+    margin-bottom: 30px;
+    min-height: 60px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.get-quote-btn {
+    padding: 14px 40px;
+    border: none;
+    border-radius: 25px;
+    background: linear-gradient(135deg, #f9b233 0%, #f59e0b 100%);
+    color: white;
+    font-size: 16px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    box-shadow: 0 4px 15px rgba(245, 158, 11, 0.3);
+}
+
+.get-quote-btn:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 6px 20px rgba(245, 158, 11, 0.4);
+}
+
+.get-quote-btn:active {
+    transform: translateY(0);
+}
+
+.get-quote-btn:disabled {
+    opacity: 0.6;
+    cursor: not-allowed;
+    transform: none;
+}
+
+.footer-text {
+    text-align: center;
+    color: #718096;
+    font-size: 14px;
+    margin-top: 20px;
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+    .header h1 {
+        font-size: 32px;
+    }
+
+    .category-buttons {
+        gap: 8px;
+    }
+
+    .category-btn {
+        padding: 8px 16px;
+        font-size: 13px;
+    }
+
+    .quote-card {
+        padding: 40px 20px;
+    }
+
+    .quote-text {
+        font-size: 16px;
+    }
+}
+
+@media (max-width: 480px) {
+    body {
+        padding: 15px;
+    }
+
+    .header h1 {
+        font-size: 24px;
+    }
+
+    .header p {
+        font-size: 14px;
+    }
+
+    .category-buttons {
+        gap: 6px;
+    }
+
+    .category-btn {
+        padding: 8px 12px;
+        font-size: 12px;
+    }
+
+    .quote-card {
+        padding: 30px 15px;
+    }
+
+    .quote-icon {
+        font-size: 36px;
+    }
+}
